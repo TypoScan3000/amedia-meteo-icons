@@ -1,9 +1,9 @@
 
 # Amedia Weather Icons
 
-<img align="right" src="https://github.com/amedia/meteo-icons/blob/master/icon.png" /> These icons are made public available under a Creative Common license (See license details below).
+<img align="right" src="https://github.com/amedia/meteo-icons/blob/master/icon.png" /> These icons are made publicly available under a Creative Commons license (See license details below).
 
-We have implemented all the symbols you get out of the weather data api from the Norwegian Meteorological Institute. And our icon id's match the symbol id's in that api. However, you will find that our icons have taken another visual approach on some of the icons. Feel free to compare our icons to the [MET icons](http://api.met.no/weatherapi/weathericon/1.1/documentation). 
+We have implemented all the symbols you get out of the weather data api from the Norwegian Meteorological Institute. And our icon IDs match the symbol IDs in that api. However, you will find that our icons have taken another visual approach to some of the icons. Feel free to compare our icons to the [MET icons](http://api.met.no/weatherapi/weathericon/1.1/documentation). 
 
 The icons are organized in three different folders:
 
@@ -85,7 +85,7 @@ http://creativecommons.org/licenses/by-nc-sa/4.0/
 * 42.svg LightSleetSun
 * 43.svg HeavySleetSun
 * 44.svg LightSnowSun
-* 45.svg HeavysnowSun
+* 45.svg HeavySnowSun
 * 46.svg Drizzle
 * 47.svg LightSleet
 * 48.svg HeavySleet
